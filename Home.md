@@ -35,6 +35,7 @@ Ein kan prøve å gje branch namn på følgande måte:
 | feat    | Feature I'm adding or expanding                       |
 | bug     | Bug fix or experiment                                 |
 | junk    | Throwaway branch created to experiment                |
+| docs    | Custom: Brukt for branches relatert til dokumentasjon |
 
 Denne måten å gje namn på er inspirert av Git-flow, med nokre modifikasjonar
 
