@@ -19,6 +19,7 @@ Ein kan prøve å gje branch namn på følgande måte:
     feat-10-client-403
 ```
 **Issue type**
+
 |Prefix   | Bruksområde                                           |
 |:-------:|-------------------------------------------------------|
 | wip     | Works in progress; stuff I know won't be finished soon|
@@ -29,8 +30,8 @@ Ein kan prøve å gje branch namn på følgande måte:
 Denne måten å gje namn på er inspirert av Git-flow, med nokre modifikasjonar
 
 #### Ref: 
-- [](https://github.com/chrisjlee/git-style-guide)
-- [](http://nvie.com/posts/a-successful-git-branching-model/)
+- [git-style-guide](https://github.com/chrisjlee/git-style-guide)
+- [git-flow](http://nvie.com/posts/a-successful-git-branching-model/)
 
 ## Pull Request
 Pull request skal gå til `develop`, slik at vi kan holde master rein.
