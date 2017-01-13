@@ -5,6 +5,15 @@
 Ein god praktis for `commits` ligg her
 [Semantic commits](https://seesparkbox.com/foundry/semantic_commit_messages)
 
+Gjer du endringar som er større enn `hot-fix`, så bør du vurdere å skrive lengre commits
+
+```
+commit title (Slik som i semantisk commit meldingar. Presens form)
+
+Lengre beskrivelse, 
+bakgrunn og begrunnelse for kva gjerast og kvifor detter vart gjort
+```
+
 ## Branch namn
 Ein kan prøve å gje branch namn på følgande måte:
 ```
