@@ -8,4 +8,4 @@
 _Avtalen gjelder fra 15.01.2017 til 31.04.17._
 
 Undertegnende:  
-Daniel Lisø, Fredrik Lindhagen, Sigurd Øines, Ruben Johannessen, Thomas André Skaaheim
+**__Daniel Lisø, Fredrik Lindhagen, Sigurd Øines, Ruben Johannessen, Thomas André Skaaheim__**
