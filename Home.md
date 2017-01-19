@@ -1,4 +1,4 @@
-**Agile board** [](https://trello.com/b/wRiaI90q/chriba-v2-0)
+**Agile board** [trello.com](https://trello.com/b/wRiaI90q/chriba-v2-0)
 
 ## Viktige artiklar
 - [Installering](https://github.com/Fr3dric0/chriba2/wiki/Installering)
